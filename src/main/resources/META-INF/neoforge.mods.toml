@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="happyplayground"
+version="0.1.0"
+displayName="HAPPY PLAYGROUND 3D"
+description='''A modular indoor soft-play playground for Minecraft.'''

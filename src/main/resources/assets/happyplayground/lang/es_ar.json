@@ -1,0 +1,11 @@
+{
+  "itemGroup.happyplayground.main": "HAPPY PLAYGROUND 3D",
+  "block.happyplayground.padded_panel": "Panel acolchado",
+  "block.happyplayground.padded_tube": "Tubo acolchado",
+  "block.happyplayground.net_panel": "Panel de red 3D",
+  "block.happyplayground.play_platform": "Plataforma de juego",
+  "block.happyplayground.ball_pit": "Piscina de pelotas",
+  "block.happyplayground.spiral_closed_slide": "Tobogán espiral cerrado",
+  "block.happyplayground.straight_open_slide": "Tobogán recto abierto",
+  "block.happyplayground.straight_closed_slide": "Tobogán recto cerrado"
+}

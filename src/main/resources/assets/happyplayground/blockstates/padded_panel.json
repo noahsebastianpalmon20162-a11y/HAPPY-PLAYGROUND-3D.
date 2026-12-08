@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "happyplayground:block/padded_panel"
+    }
+  }
+}
